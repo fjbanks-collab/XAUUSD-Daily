@@ -1,58 +1,58 @@
-# XAUUSD DAILY QUANTITATIVE ASSESSMENT - 2026-11-27 (Pre-London, 07:00 UTC)
+# XAUUSD DAILY QUANTITATIVE ASSESSMENT - 2026-11-30 (Pre-London, 07:00 UTC)
 
 ## AT A GLANCE
 | | |
 |---|---|
-| **Stance** | 🔴 BEARISH CONFLUENCE — shorts/fading-rallies favored |
-| **Composite** | -3 / 4 |
-| **Confidence** | LOW — `market_levels.json` has not refreshed since 2026-11-17T06:55:02Z (now ~10 days / ~240h stale across every field, including the live bid/ask/tick, not just the bar history), so every price below is sourced from dated financial media (Kitco/Reuters wire, Investing.com-sourced prints, Mitrade) rather than a live broker tick |
-| **Current spot** | ~$3,583.58 — **web-sourced estimate** (Investing.com-sourced print, Friday Nov 27 Asian session; no live MT5 confirmation) |
-| **Level above** | $3,612-3,636 (Nov 23 failed-bounce high / session high, still overhead resistance, unreclaimed) |
-| **Level below** | $3,500 (psychological/structural level broken intraday Nov 25 for the first time since Sept 2025) · $3,454 (Nov 25 intraday low, ~15-month low) |
-| **Why** | Composite -3: XAUUSD remains capped in a $3,565-3,584 dead-cat band below the broken $3,500-3,520 double-bottom with no reclaim of the $3,612-3,636 zone (-1), DXY stays firm with December-hike odds hardening to ~99.4% and no rollover signature (-1), USOIL stays an unscored data gap (0), GDX/GDXJ remain the persistent bearish vote with no fresh tandem-bottom confirmation found (-1) |
-| **Watch today** | None scheduled in the next 1-2 sessions — today (Fri Nov 27) is US Black Friday (early-close, thin post-Thanksgiving liquidity); next NFP ~Dec 4, next FOMC decision Dec 8-9 (~99.4% priced for a 25bp *hike* per Mitrade/CME-linked commentary, up from ~96.4% a day ago) |
-| **Vs yesterday** | Prior report (Nov 26) composite **-3 (bearish confluence) → today -3 (bearish confluence)**: unchanged — gold ticked up marginally from Thursday's ~$3,565.41 print to ~$3,583.58 in Friday's thin Asian session, but stayed capped well below the broken $3,612-3,636 zone while December hike odds hardened further (96.4%→99.4%); no vote flipped |
+| **Stance** | ⚪ STAND ASIDE — no execution authorised |
+| **Composite** | -1 / 4 |
+| **Confidence** | LOW — `market_levels.json` has not refreshed since 2026-11-17T06:55:02Z (now ~13 days / ~310h stale across every field, including the live bid/ask/tick, not just bar history), so every price below is sourced from dated financial media rather than a live broker tick |
+| **Current spot** | ~$3,690 — **web-sourced estimate** (Monday Nov 30 Asian-session print, +1% intraday; no live MT5 confirmation) |
+| **Level above** | $3,700 (near-term technical/psychological cap) · $3,750-3,800 (next flagged resistance zone) |
+| **Level below** | $3,500 (broken psychological pivot, now support-turned-resistance) · $3,426.35 (Nov 25 sweep low / 15-month low, hard structural invalidation) |
+| **Why** | Composite -1: XAUUSD flips bullish (+1) on a confirmed sweep-and-reclaim off the $3,426.35 low, but DXY (-1, still in structural uptrend) and GDX/GDXJ (-1, no confirmed tandem bottom) offset it, with USOIL unscored (0) |
+| **Watch today** | None within the next 1-2 sessions; nearest catalysts are US Nov NFP (Fri Dec 4), FOMC decision (Dec 8-9, ~99% priced for a 25bp hike per CME FedWatch), Nov CPI (Dec 10) |
+| **Vs yesterday** | Nov 27 composite **-3 (bearish confluence) → today -1 (stand aside)**: XAUUSD vote flipped -1→+1 after a sweep of a fresh 15-month low ($3,426.35) and a >3% weekly reversal to ~$3,690; DXY and GDX/GDXJ stay bearish, pulling the composite out of execution range |
 
 ## DAILY 4-VOTE LEDGER
-- 🔴 XAUUSD: seeking DCL, confirmed breakdown continuation, dead-cat range below broken support | Price broke the Nov 20 double-bottom ($3,516-3,520) on Nov 25, trading below $3,500 for the first time since Sept 2025 with an intraday low near $3,454; Thursday's Reuters wire print had spot ~$3,565.41 (-0.4% by 0830 GMT), and Friday's Asian session print was ~$3,583.58 on stronger-than-expected US inflation data reinforcing December hike bets — a sustained multi-session decline with no reclaim of any broken swing low, which the rubric treats as confirmed breakdown rather than mere compression | vote: **-1**
-- 🔴 DXY: hawkish-Fed-driven expansion persists, no rollover signature | DXY's push to a 19-month high near 103.78 (Nov 18) remains the structural backdrop; Friday's wire reports the dollar index firmer intraday as the same inflation print that pressured gold reinforced a December hike, with Mitrade citing ~99.4% market-implied odds of a 25bp December hike (up from ~96.4% the day prior) — sustained strength with no reversal signature, so this stays bearish for gold | vote: **-1**
-- ⚪ USOIL: data blackout persists / no reversal signature | MT5 still returns "symbol not found" for WTI_V6_CFD; no fresher dated WTI print was found this cycle beyond the already-stale Nov 19 reference (~$83.26, lowest close since Aug 26 on an inventory build), and oversupply-driven oil weakness is neither a confirmed distribution top nor a DCL-then-impulsive-rally — left unscored rather than forced | vote: **0**
-- 🔴 GDX/GDXJ: continued underperformance, no confirmed tandem bottom | GDX's sharp 6.07% drop to 74.74 on Nov 18 (vs. its last MT5-confirmed 79.20) remains the most recent confirmed miner print; no Nov 24-27 reporting was found this cycle showing miners stabilizing in tandem with spot's marginal bounce, so the persistent bearish divergence carries over unchanged | vote: **-1**
+- 🟢 XAUUSD: confirmed DCL, structural sweep-and-reclaim | Gold swept a fresh 15-month low at $3,426.35 around Nov 25 (clearing even the already-broken $3,500-3,520 double-bottom), then reversed sharply — up more than 3% on the week and +1% intraday Monday to ~$3,690 in Asian trade — a textbook sweep of a prior swing low followed by a multi-session higher-low reclaim | vote: **+1**
+- 🔴 DXY: structural expansion persists, no rollover confirmed | DXY broke through a cluster of technical resistance in mid-November (World Gold Council Weekly Markets Monitor, Nov 16), and FXStreet's Nov 27 report still describes gold "defying a surging US Dollar" even as it rallied — dollar strength has not shown a reversal signature | vote: **-1**
+- ⚪ USOIL: continuing oversupply-driven decline, no reversal signature / data gap | WTI broke below $83 on Nov 18 (3-month low, IEA flagging oversupply into 2027) and extended losses Nov 25 as Russia-Ukraine peace-talk supply fears added pressure; the MT5 feed itself returns "symbol not found" for WTI — a sustained decline but neither a confirmed distribution top nor an impulsive DCL-driven rally, left unscored | vote: **0**
+- 🔴 GDX/GDXJ: no confirmed tandem bottom, persistent underperformance | The last confirmed print (Nov 18) showed GDX down 6.07% intraday to ~74.74 vs. its last MT5-confirmed 79.20, and a Nov 17 FXStreet piece warned of "another wave down" in the sector; no dated reporting was found through Nov 25-30 showing miners stabilizing or rallying in tandem with gold's sharp bounce | vote: **-1**
 
-**COMPOSITE SCORE: -3 / 4**
-**STANCE: BEARISH CONFLUENCE**
+**COMPOSITE SCORE: -1 / 4**
+**STANCE: STAND ASIDE**
 
 ## RATIONALE
-The MT5 bridge outage has now persisted for roughly ten days — `market_levels.json` last refreshed 2026-11-17T06:55:02Z, with the live bid/ask fields equally dead — so this report again leans on dated financial media rather than a broker tick, and confidence stays LOW despite the composite holding firmly negative. Within that gap, gold remains trapped in a dead-cat band beneath the broken $3,500-3,520 double-bottom: Thursday's wire had spot near $3,565.41 (-0.4%), and Friday's thin Asian-session print ticked up only to ~$3,583.58 as stronger-than-expected US inflation data reinforced December rate-hike bets, with no reclaim of the $3,612-3,636 resistance zone (Vote 1: -1). The dollar remains the explicit driver — DXY's 19-month-high backdrop (~103.78, Nov 18) was reinforced again Friday as the same inflation print lifted market-implied December hike odds to ~99.4% (from ~96.4% a day prior), with no DXY rollover in sight (Vote 2: -1). WTI stays an unscored data gap for an eleventh straight day, with no fresher print found and no reversal signature either way (Vote 3: 0). Gold miners remain the fourth bearish vote — GDX's 6.07% single-day drop on Nov 18 is still the most recent confirmed print, and no tandem-bottom signal was found this cycle (Vote 4: -1). The resulting -3/4 composite stays in the high-confidence bearish band, but today is US Black Friday with thin post-holiday liquidity, so any execution should be confirmed against a live tick and sized down accordingly; no FOMC/CPI/NFP print falls within the next 1-2 sessions (next is NFP ~Dec 4, FOMC Dec 8-9, ~99.4% priced for a hike).
+Gold's structural picture flipped this cycle: after sweeping a fresh 15-month low at $3,426.35 around Nov 25 — clearing even the already-broken $3,500-3,520 double bottom — price staged a sharp multi-session reversal, gaining more than 3% on the week and extending to roughly $3,690 by Monday's Asian session, a textbook liquidity-sweep-and-reclaim that flips Vote 1 to +1. That reversal, however, is not confirmed by the broader intermarket picture: the Dollar Index broke through a cluster of technical resistance in mid-November and, per FXStreet's Nov 27 report, was still "surging" even as gold rallied, so no DXY rollover has been confirmed (Vote 2: -1). WTI continues grinding lower on an IEA-flagged oversupply narrative and Russia-Ukraine peace-talk supply fears, with neither a confirmed distribution top nor an impulsive breakout either way, so it stays unscored (Vote 3: 0). Gold miners remain the unresolved vote — the last confirmed GDX print (Nov 18) showed a sharp ~6% intraday drop, and no dated reporting through Nov 25-30 confirms miners stabilizing in tandem with spot's rebound, so this vote stays bearish pending confirmation (Vote 4: -1). The net -1/4 composite sits inside the stand-aside band: gold's reversal is real and structurally significant, but it lacks the DXY and miner confirmation a high-conviction long would need, so no execution is sanctioned. Separately, this report leans heavily on patchy web sourcing because the MT5 bridge (`market_levels.json`) has not refreshed in roughly 13 days — treat all price levels as directional rather than exact — and reduce size regardless of any future signal ahead of the Dec 4 NFP and Dec 8-9 FOMC (~99% priced for a hike).
 
 ## VISUAL TRADE PLAN - PRICE LADDER (XAUUSD)
 ```
-3636.00   ---  Nov 23 failed-bounce high; a reclaim here is the hard invalidation for the bear thesis
-3612.00   ---  Nov 23 session high / immediate retest resistance zone
-3583.58  >>>  CURRENT SPOT — web-sourced estimate (Investing.com-sourced print, Fri Nov 27 Asian session); no live MT5 tick available
-3565.41   ---  Thu Nov 26 wire print; a dip back here keeps structure inside the recent dead-cat range
-3500.00   ---  psychological/structural level broken intraday Nov 25 for the first time since Sept 2025
-3454.00   ---  Nov 25 intraday low (~15-month low); sweep/continuation target on a resumed breakdown
+3800.00   ---  upper resistance zone flagged by technicians; fresh selling seen emerging here on a continued bounce
+3700.00   ---  near-term psychological/technical resistance cap, repeatedly flagged this week
+3690.00  >>>  CURRENT SPOT — web-sourced estimate (Mon Nov 30 Asian session, +1% intraday); no live MT5 tick available
+3633.00   ---  Nov 27 intraday print; immediate retest/support on a pullback from the current bounce
+3500.00   ---  psychological/structural level broken Nov 25; now a key support-turned-resistance pivot
+3426.35   ---  Nov 25 sweep low (15-month low); hard invalidation for the bullish reversal thesis if retested and lost
 ```
 
 ## QUARTERLY THEORY SESSION CADENCE
-- Q1 (06:00-07:30 UTC): asian range capture — thin Black-Friday flows; expect consolidation inside the $3,565-3,584 dead-cat band.
-- Q2 (07:30-09:00 UTC): judas swing — watch for a probe back toward $3,612-3,636 that fails and fades, or an early dip toward $3,500-3,454 that triggers continuation; composite -3 favors fading any upside probe, though post-holiday thin volume raises false-break risk.
-- Q3 (09:00-10:30 UTC): true trend distribution — with composite inside the bearish-confluence band, expect any directional trend to lean lower, but the US Black Friday early-close will likely cap follow-through and volume today.
-- Q4 (10:30-12:00 UTC): terminal distribution — watch whether price closes below $3,500 (confirms continuation toward $3,454 and below) or back above $3,636 (would challenge the bearish read); size should stay reduced given today's post-holiday thin liquidity.
+- Q1 (06:00-07:30 UTC): asian range capture, baseline liquidity formation — expect continued consolidation just under the $3,700 cap after the Asian-session push to ~$3,690; the stand-aside composite argues against reading too much into this range.
+- Q2 (07:30-09:00 UTC): judas swing / liquidity run against composite bias — watch for a probe above $3,700 that fails back into range, or a dip toward $3,633-3,650 that attracts buyers; with no vote at a conviction extreme, treat either as liquidity-grab noise rather than a signal.
+- Q3 (09:00-10:30 UTC): true trend distribution in direction of composite bias — with composite flat at -1, no directional edge is sanctioned; any London trend move should be treated as fade-back-to-range risk rather than chased in either direction.
+- Q4 (10:30-12:00 UTC): terminal distribution, reversal or rebalance — watch whether price closes the session back above $3,700 (would add weight to the bullish reversal and warrant rechecking DXY/miners for confirmation) or loses $3,633 (would question the reversal's durability); no trade is authorised today regardless.
 
 ## EXECUTION PARAMETERS
-- Directional bias: short
-- Entry trigger: fade a retest/rejection of $3,612-3,636 resistance, or a confirmed break and acceptance below $3,500, in the direction of continuation lower — confirm current price against a live feed first given the ~10-day-stale MT5 bridge, and do not size up on web-sourced levels alone
-- Take profit 1: $3,500 (re-test/break of the psychological level)
-- Take profit 2: $3,454 and below (open toward fresh multi-year lows if broken)
-- Hard invalidation: a confirmed close back above $3,636 (Nov 23 failed-bounce high)
-- Re-arm conditions: shorts are already sanctioned by composite math, but reduce size materially until the MT5 bridge pushes a fresh snapshot and confirms these levels on a live tick, and reduce further given today's Black-Friday thin liquidity. Longs would need the composite back to ≥+3 — e.g., a confirmed H4 higher-low reclaim above $3,612-3,636, DXY confirming a genuine structural rollover (not just a pause), WTI confirming a distribution top, and miners stabilizing in tandem with spot.
+- Directional bias: cash
+- Entry trigger: NONE authorised — composite sits at -1/4, inside the -2..+2 stand-aside band
+- Take profit 1: n/a
+- Take profit 2: n/a
+- Hard invalidation: n/a
+- Re-arm conditions: longs would need DXY to show a genuine rollover (failure at its mid-November resistance cluster, or a lower structural high) and/or GDX/GDXJ to confirm a tandem bottom with spot (composite to ≥+3); shorts would need XAUUSD to lose the $3,426.35 sweep low and re-confirm breakdown (composite to ≤-3). Either way, confirm all levels against a live MT5 tick once the bridge resumes — this report is built on web-sourced prices because `market_levels.json` has been stale for ~13 days — and reduce size/flatten ahead of the Dec 4 NFP and Dec 8-9 FOMC regardless of any future signal.
 
 ## SOURCES
-- `market_levels.json` (repo root) — MetaTrader5 / IC Markets Global, `generated_at_utc` 2026-11-17T06:55:02Z (stale, unrefreshed for ~10 consecutive days as of this run)
-- [Gold drifts lower as Fed rate-hike fears loom (Kitco/Reuters wire, Nov 26 2026)](https://www.kitco.com/news/off-the-wire/2026-11-26/gold-drifts-lower-fed-rate-hike-fears-loom)
-- [Gold Slips as Strong US Inflation Data Fuels Fed Rate Hike Bets (World Today Journal, citing Investing.com, Nov 27 2026)](https://world-today-journal.com/gold-slips-as-strong-us-inflation-data-fuels-fed-rate-hike-bets/)
-- [Gold Price Analysis Today (Mitrade, Nov 27 2026 — ~99.4% December hike odds)](https://www.mitrade.com/insights/commodity-analysis/commodity/gold-dips-holiday-trading-recession-fears)
+- `market_levels.json` (repo root) — MetaTrader5 / IC Markets Global, `generated_at_utc` 2026-11-17T06:55:02Z (stale, unrefreshed for ~13 consecutive days as of this run)
+- [Gold defies surging US Dollar and Treasury yields as bulls target $3,700 (FXStreet, Nov 27 2026)](https://www.fxstreet.com/news/gold-defies-surging-us-dollar-and-treasury-yields-as-bulls-target-3-700-202611271819)
+- [Weekly Markets Monitor: Waller the Dollar (World Gold Council, Nov 16 2026)](https://www.gold.org/goldhub/gold-focus/2026/11/weekly-markets-monitor-waller-dollar)
+- [Gold Rebounds Over $200 to a More Than One-Week High as US Nonfarm Payrolls Loom (TMGM, late Nov 2026)](https://www.tmgm.com/en/analysis/market-insight/gold-rebounds-ahead-payrolls)
 
 Price/structure from live MT5 feed (market_levels.json). Not investment advice.
