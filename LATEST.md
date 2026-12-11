@@ -1,58 +1,57 @@
-# XAUUSD DAILY QUANTITATIVE ASSESSMENT - 2026-12-10 (Pre-London, 07:00 UTC)
+# XAUUSD DAILY QUANTITATIVE ASSESSMENT - 2026-12-11 (Pre-London, 07:00 UTC)
 
 ## AT A GLANCE
 | | |
 |---|---|
-| **Stance** | 🟢 BULLISH CONFLUENCE — prioritize longs on manipulation sweeps |
-| **Composite** | +3 / 4 |
-| **Confidence** | HIGH — `market_levels.json` generated 2026-12-10T06:55:02Z, ~11 minutes old at run time; XAUUSD/DXY ticks and bars are fully current through the 08:00 UTC H4 bar. GDX/GDXJ's H4 array has no Dec 9 prints (known bar-lag gap) but their D1 bars and tick (Dec 9 22:54:59 UTC NYSE close) are current and sufficient to score the vote. USOIL remains unscored (MT5 symbol error persists), capping the ledger at three working votes rather than downgrading confidence from staleness |
-| **Current spot** | $3,784.10 (live bid, MT5 IC Markets) |
-| **Level above** | $3,803.07 (today 04:00 UTC H4 high, immediate resistance) · $3,842.89 (today 00:00 UTC H4 high, key resistance below yesterday's $3,854.34 cycle high) |
-| **Level below** | $3,769.94 (last H4 low, immediate support) · $3,754.17 (today 00:00 UTC H4 swept low, key reclaim support) |
-| **Why** | XAUUSD (+1, post-FOMC sweep-and-reclaim within the ongoing Dec-4 cycle), DXY (+1, rejected spike/lower high vs Dec-4 peak, now capped below it) and GDX/GDXJ (+1, both printed fresh cycle highs in lockstep with gold) outvote USOIL's unscored/neutral read |
-| **Watch today** | US CPI (November), due 13:30 UTC today — a few hours after this report and the dominant catalyst of the session |
-| **Vs yesterday** | Dec 9 composite **+1 (stand aside) → today +3 (bullish confluence)**: DXY flipped from neutral to bullish-for-gold on its failed spike/rejection, GDX/GDXJ flipped from neutral (stale tick) to bullish on confirmed fresh highs, and XAUUSD's reclaim structure strengthened post-FOMC — crossing the +3 threshold for the first time this week |
+| **Stance** | 🔴 BEARISH CONFLUENCE — prioritize shorts / fading cycle highs |
+| **Composite** | -3 / 4 |
+| **Confidence** | HIGH — `market_levels.json` generated 2026-12-11T06:55:01Z, ~11 minutes old at run time; XAUUSD/DXY ticks and H4 bars are fully current through the 08:00 UTC bar matching the live bid. GDX/GDXJ's H4/D1 arrays end at the Dec 10 20:00 UTC bar (last NYSE close, Dec 10 22:54 UTC tick) — expected for a closed equity session, not a data gap, and sufficient to score the vote. USOIL remains unscored (MT5 symbol error persists), capping the ledger at three working votes rather than downgrading confidence from staleness |
+| **Current spot** | $3,664.99 (live bid, MT5 IC Markets) |
+| **Level above** | $3,690.46 (today's H4 high, immediate retest) · $3,754.17 (broken swing low, now key resistance/invalidation) |
+| **Level below** | $3,641.48 (today's session low, immediate sweep target) · $3,630.58 (Dec 4 daily-cycle low, key structural target) |
+| **Why** | XAUUSD (-1, confirmed DCH exhaustion and two-session breakdown with no reclaim), DXY (-1, impulsive breakout above its own prior rejected high) and GDX/GDXJ (-1, miners breaking below their recent range in tandem with spot) outvote USOIL's unscored/neutral read |
+| **Watch today** | None scheduled — November CPI and the FOMC decision already landed Dec 9-10; next high-impact US print is November PPI on Dec 15, outside the 1-2 session window |
+| **Vs yesterday** | Dec 10 composite **+3 (bullish confluence) → today -3 (bearish confluence)**: a full reversal as DXY broke above its previously-rejected 105.218 high on the post-CPI/hawkish-Fed repricing, XAUUSD's reclaim structure failed and broke down through every intervening swing low, and GDX/GDXJ flipped from confirming fresh highs to confirming a breakdown — all three working votes inverted inside 24 hours |
 
 ## DAILY 4-VOTE LEDGER
-- 🟢 XAUUSD: post-FOMC sweep-and-reclaim within an ongoing cyclical uptrend | The Dec-4 cycle (confirmed DCL at 3630.58) extended through the Dec-9 FOMC hike: price swept the prior swing-low cluster (3754.78/3747.25) down to 3717.54 (Dec 9 20:00 H4 low) on the hawkish hike headline, then reclaimed over $115 to close 3832.57; today's pullback re-swept a shallower low at 3754.17 (Dec 10 00:00 H4) and built a higher-low sequence into the current bid (3754.17 → 3757.90 → 3769.94, closes 3761.12 → 3780.75 → 3784.10) | vote: **+1**
-- 🟢 DXY: rejected spike / lower structural high, capped below the failed level | DXY spiked to 105.218 on the FOMC headline (Dec 9 20:00 H4 high) — a lower high versus the Dec 4 D1 peak of 105.273 — then was slammed back to close 104.525 same bar; price is now consolidating 104.55-104.70 (Dec 10 bars), still trapped under the failed high with no reclaim attempt | vote: **+1**
-- ⚪ USOIL: MT5 feed still returns `symbol not found or no tick`; no dated reversal (or continuation) signature available this session | vote: **0**
-- 🟢 GDX/GDXJ: miners confirming strength in lockstep with gold, not lagging | GDX broke its Dec-4 H4 high (83.73) to a fresh D1 high of 84.34 (close 83.98) and GDXJ broke its Dec-4 high (100.55) to a fresh D1 high of 102.41 (close 101.96), both printed the same session as gold's post-FOMC reclaim — tandem cycle-high confirmation, not divergence | vote: **+1**
+- 🔴 XAUUSD: confirmed DCH exhaustion → sustained breakdown, no reclaim | Price rejected the Dec-9 FOMC-driven cycle high ($3,854.34) with a clean failure, then broke every intervening swing low ($3,754.17, $3,717.54, $3,681.25) over two sessions without a single reclaim, printing a fresh low of $3,641.48 (Dec 11 04:00 UTC H4) before the current $3,664.99 bid — a confirmed daily-cycle breakdown, not compression | vote: **-1**
+- 🔴 DXY: impulsive breakout above the prior rejected high, sustained higher highs | The Dec-9 FOMC spike to 105.218 (previously a rejected/failed high) was decisively broken on Dec-10's post-CPI/hawkish-Fed repricing, running to a D1 high of 105.748 and closing 105.672 — the strongest DXY close since March 2025 — now consolidating 105.55-105.68, a structural regime shift that is bearish for gold | vote: **-1**
+- ⚪ USOIL: MT5 feed still returns `symbol not found or no tick`; no dated reversal or continuation signature available this session | vote: **0**
+- 🔴 GDX/GDXJ: miners distributing, breaking below their recent range in tandem with spot | GDX broke below its Dec-1/2 range floor to a fresh swing low of 78.74 (close 78.81, roughly -6% on the session) and GDXJ broke below 95 to a low of 94.99 (close 95.19), both confirming lower highs off Dec-9's 84.34/102.41 prints and a clean break of the prior multi-session range alongside spot's decline | vote: **-1**
 
-**COMPOSITE SCORE: +3 / 4**
-**STANCE: BULLISH CONFLUENCE**
+**COMPOSITE SCORE: -3 / 4**
+**STANCE: BEARISH CONFLUENCE**
 
 ## RATIONALE
-XAUUSD's structure remains a continuation of the Dec-4 daily cycle: Wednesday's FOMC hike (25bp, unanimous 12-0, to 4.00-4.25%) triggered an initial stop-sweep to $3,717.10-3,717.54 before gold ripped back over $115 to close near $3,832, and today's shallower pullback to $3,754.17 has already been reclaimed into the current $3,784 bid, producing a clean higher-low sequence. DXY's reaction corroborates the bullish-for-gold read — its post-FOMC spike to 105.218 failed to exceed the Dec-4 swing high of 105.273 and was rejected hard, leaving the dollar capped under a lower high even with a hawkish "more hikes in 2027" signal from the Fed, which is itself a tell that positioning, not policy, is driving price. GDX and GDXJ both broke to fresh multi-week highs the same session as gold's reclaim, confirming rather than lagging the move, which removes the usual miner-divergence veto. USOIL stays unscored with the MT5 feed still down, leaving the ledger at three working votes; composite nonetheless clears the bullish threshold at +3/4. The one material caveat: November CPI prints at 13:30 UTC today, only hours after this report, and a hot read would revive Fed-hawkishness and could reverse DXY's rejection — this is pre-event positioning, not a basis to hold full size through the release.
+XAUUSD's Dec-4 daily cycle terminated at the Dec-9 FOMC spike high of $3,854.34 and has since unwound in a sustained two-session decline, breaking the $3,754.17, $3,717.54 and $3,681.25 swing lows in succession with zero reclaim before printing a fresh low of $3,641.48 — a confirmed daily-cycle-high exhaustion, not mere compression. The move was triggered by the November CPI print (headline -0.1% m/m on lower gasoline, core +0.2% m/m / 2.9% y/y, broadly in line with expectations) landing alongside the Fed's 25bp hike and hawkish "more hikes in 2027" dot plot, a combination markets read as cooling data with no path to easing — and the dollar responded by breaking decisively above its own rejected Dec-9 high of 105.218 to close 105.672, its strongest close since March 2025, flipping Vote 2 to confirmed bearish-for-gold expansion. GDX and GDXJ corroborated rather than diverged, both breaking below their prior multi-session ranges (78.74 and 94.99 respectively) in lockstep with spot, removing any stabilization signal that could offset the other three votes. USOIL remains unscored with the MT5 feed still erroring, leaving the ledger at three working votes, but the composite already clears the -3 bearish threshold on XAUUSD, DXY and GDX/GDXJ alone. No high-impact US data is scheduled in the next 1-2 sessions — November PPI isn't due until Dec 15 — so this is a clean post-event confluence read rather than pre-event positioning, though the breakdown is only ~36 hours old and liquidity can still chase stops in either direction into the London/NY handoff.
 
 ## VISUAL TRADE PLAN - PRICE LADDER (XAUUSD)
 ```
-3854.34   ---  Dec 9 20:00 UTC H4 high; post-FOMC cycle high, extended upside target
-3842.89   ---  Dec 10 00:00 UTC H4 high; today's intraday high, immediate resistance
-3784.10  >>>  CURRENT SPOT — live MT5 bid
-3769.94   ---  Dec 10 08:00 UTC H4 low; immediate support / latest higher-low
-3754.17   ---  Dec 10 00:00 UTC H4 swept low; key reclaim support, structure invalidation on a clean break
-3717.54   ---  Dec 9 20:00 UTC H4 low; post-FOMC sweep low, hard invalidation reference
+3754.17   ---  Dec 10 00:00 UTC H4 low (broken support, now resistance); hard invalidation on a reclaim
+3690.46   ---  Dec 11 00:00 UTC H4 high; immediate retest / judas-swing zone
+3664.99  >>>  CURRENT SPOT — live MT5 bid
+3641.48   ---  Dec 11 04:00 UTC H4 low; today's session low, immediate sweep target
+3630.58   ---  Dec 4 D1 low; prior daily-cycle low, key structural target
 ```
 
 ## QUARTERLY THEORY SESSION CADENCE
-- Q1 (06:00-07:30 UTC): asian range capture, baseline liquidity formation — overnight sweep of 3754.17 and reclaim to 3784 has already set the range; expect consolidation to hold above 3769.94 as this window closes.
-- Q2 (07:30-09:00 UTC): judas swing / liquidity run against composite bias — with the ledger bullish (+3), a probe back toward 3769.94/3754.17 to run stops is the expected judas leg; a fakeout that doesn't close below 3754.17 would confirm it as a false move.
-- Q3 (09:00-10:30 UTC): true trend distribution in direction of composite bias — bias favors a push back toward 3803-3843 if the judas sweep holds, but size should already be trimmed with CPI landing at 13:30 UTC shortly after this window.
-- Q4 (10:30-12:00 UTC): terminal distribution, reversal or rebalance — expect range compression and de-risking into the London close as desks square up ahead of the 13:30 UTC November CPI print, the session's real catalyst.
+- Q1 (06:00-07:30 UTC): asian range capture, baseline liquidity formation — overnight range has already captured the sweep to 3641.48 and a modest bounce to 3664.99; expect the window to close with range holding below 3690.46.
+- Q2 (07:30-09:00 UTC): judas swing / liquidity run against composite bias — with the ledger bearish (-3), a probe back toward 3690.46-3717.54 to run buy-stops is the expected judas leg; a failure to close back above 3717.54 confirms it as a false move.
+- Q3 (09:00-10:30 UTC): true trend distribution in direction of composite bias — bias favors a push back toward 3641.48 and then 3630.58 if the judas sweep rejects as expected; no scheduled event risk this window to disrupt the move.
+- Q4 (10:30-12:00 UTC): terminal distribution, reversal or rebalance — watch for exhaustion near 3630.58 (the prior D1 cycle low) as desks square up into the London close; a clean sweep-and-reclaim there would be the first sign of stabilization.
 
 ## EXECUTION PARAMETERS
-- Directional bias: long
-- Entry trigger: reclaim/rejection off a retest of the 3769.94-3754.17 judas-swing zone, or a break-and-hold above 3803.07 confirming continuation
-- Take profit 1: 3842.89
-- Take profit 2: 3854.34
-- Hard invalidation: 3717.54 (a close below negates the reclaim structure and flips Vote 1 toward 0/-1)
-- Re-arm conditions: reduce size / avoid adding into the 13:30 UTC November CPI print; a hot print reviving Fed-hawkish repricing could flip DXY's vote back to 0 and pull composite back inside the -2..+2 stand-aside band — reassess the full ledger immediately after the release before holding full size
+- Directional bias: short
+- Entry trigger: rejection/short entry on a retest of the 3690.46-3717.54 judas-swing zone that fails to close back above 3717.54, or a break-and-hold below 3641.48 confirming continuation
+- Take profit 1: 3641.48
+- Take profit 2: 3630.58
+- Hard invalidation: 3754.17 (a close back above negates the breakdown structure and flips Vote 1 toward 0/+1)
+- Re-arm conditions: a reclaim/close above the 3717.54-3754.17 zone with DXY failing to hold its 105.55+ breakout would flip votes back toward 0 and pull composite into the -2..+2 stand-aside band — reassess the full ledger before adding risk; no scheduled event risk currently requires de-risking, but watch for unscheduled Fedspeak given the hawkish post-FOMC tone
 
 ## SOURCES
-- `market_levels.json` (repo root) — MetaTrader5 / IC Markets Global, `generated_at_utc` 2026-12-10T06:55:02Z (fresh)
-- [Kitco: Gold jumps nearly 2%, silver surges over 4% after Fed rate hike (Dec 9, 2026)](https://www.kitco.com/news/article/2026-12-09/gold-jumps-nearly-2-silver-surges-over-4-after-fed-rate-hike-kitco-pm)
-- [Forbes: Fed Dashes Hopes Of Gold Rally After Signaling More Interest Rate Hikes (Dec 9, 2026)](https://www.forbes.com/sites/conormurray/2026/12/09/fed-dashes-hopes-of-gold-rally-after-signaling-more-interest-rate-hikes/)
-- [BLS: CPI release schedule — November 2026 data due Dec 10, 2026, 08:30 AM ET (13:30 UTC)](https://www.bls.gov/schedule/news_release/cpi.htm)
+- `market_levels.json` (repo root) — MetaTrader5 / IC Markets Global, `generated_at_utc` 2026-12-11T06:55:01Z (fresh)
+- [Amillex Daily Market Commentary: Mild US CPI fails to ease rate hike fears, gold slumps as the dollar surges (Dec 11, 2026)](https://www.amillex.com/2026/12/11/amillex-daily-market-commentary-mild-us-cpi-fails-to-ease-rate-hike-fears-gold-slumps-as-the-dollar-surges/)
+- [FXEmpire: Gold and Silver Price Forecast — Dollar Surge Fuels Selloff After CPI](https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-dollar-surge-fuels-selloff-after-cpi-1651473)
+- [Thrive in Markets: Next PPI — Tuesday 15 December 2026, 13:30 UTC](https://thriveinmarkets.com/ja/calendar/indicator/ppi/)
 
 Price/structure from live MT5 feed (market_levels.json). Not investment advice.
