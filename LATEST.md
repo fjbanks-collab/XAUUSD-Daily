@@ -1,58 +1,58 @@
-# XAUUSD DAILY QUANTITATIVE ASSESSMENT - 2026-12-14 (Pre-London, 07:00 UTC)
+# XAUUSD DAILY QUANTITATIVE ASSESSMENT - 2026-12-15 (Pre-London, 07:00 UTC)
 
 ## AT A GLANCE
 | | |
 |---|---|
-| **Stance** | 🟢 BULLISH CONFLUENCE — prioritize longs on manipulation sweeps |
-| **Composite** | +3 / 4 |
-| **Confidence** | MODERATE — `market_levels.json` `generated_at_utc` is 2026-12-13T12:29:39Z (~18.6h old, inside the 20h threshold), but every tick (XAUUSD/DXY/GDX/GDXJ) is frozen at Friday Dec-11 cash close — the bridge ran inside the weekend dead window before Monday trading resumed. The completed Dec-11 H4/D1 structure driving the vote calls is solid and corroborated by independent reporting of Friday's ~$3,730 settle, but the report cannot see the ~9 hours of live Monday Asian-session trading since Sunday's 22:00 UTC reopen; unverified retail sources flag a possible pullback toward ~$3,705 — confirm spot at London open before sizing |
-| **Current spot** | $3,731.15 (MT5 bid, Friday Dec-11 20:00 UTC cash close — weekend-stale, see Confidence; unverified web quotes suggest ~$3,705 into Monday) |
-| **Level above** | $3,740.13 (Dec-11 H4 high, immediate retest) · $3,842.89 (Dec-10 H4 high, extended target) |
-| **Level below** | $3,716.04 (Dec-11 20:00 H4 low, first support) · $3,641.48 (Dec-11 swept daily-cycle low, hard invalidation) |
-| **Why** | XAUUSD (+1, confirmed DCL sweep-and-reclaim), DXY (+1, rejection and rollover from its own breakout high) and GDX/GDXJ (+1, miners sweeping a marginal low and reclaiming in tandem with spot) outvote USOIL's neutral/range-bound read |
-| **Watch today** | November PPI — Tuesday Dec-15, 13:30 UTC (next trading session) — within the 1-2 session event-risk window; reduce size / avoid holding full size through it |
-| **Vs yesterday** | Dec 11 composite **-3 (bearish confluence) → today +3 (bullish confluence)**: a full reversal — the Dec-11 morning report only saw the early sweep to $3,641.48 before the 08:00 UTC reclaim bar printed; with the full session now visible, gold swept the low and reclaimed over $90 back to close at the top of its range, while DXY failed to extend above 105.683-105.748 and rolled over, and GDX/GDXJ swept a marginal low before reclaiming — all three working votes inverted once the full Dec-11 session closed |
+| **Stance** | ⚪ STAND ASIDE — no execution authorised |
+| **Composite** | -2 / 4 |
+| **Confidence** | MODERATE — `market_levels.json` `generated_at_utc` is 2026-12-15T06:55:03Z (~11 min old), and XAUUSD/GDX/GDXJ ticks and bars are current and internally consistent; but the DXY tick/bars are frozen at Friday 2026-12-11T23:59:59Z (~79h stale, no Monday data at all — not just a bar-lag, the feed itself stopped updating over the weekend) and USOIL still returns `symbol not found or no tick`, so both of those votes lean on web corroboration rather than the live MT5 feed |
+| **Current spot** | $3,695.15 (MT5 bid, live) |
+| **Level above** | $3,716.04 (Dec-11 20:00 UTC H4 low, now broken-structure resistance) · $3,747.74 (Dec-14 00:00 UTC H4/D1 high, deeper overhead supply) |
+| **Level below** | $3,652.28 (today's Asian-session H4 sweep low) · $3,641.48 (Dec-11 04:00 UTC H4 low, key structural support) |
+| **Why** | DXY (-1, dollar strength reasserting into fresh multi-week highs per web corroboration) and GDX/GDXJ (-1, miners broke to a fresh multi-week low on Dec-14, severely lagging spot's bounce attempt) outvote XAUUSD's unconfirmed H4 bounce (0) and USOIL's still-neutral oversupply drift (0); composite -2 sits inside the stand-aside band |
+| **Watch today** | November PPI — Tue Dec-15, 13:30 UTC / 8:30am ET — the session's dominant catalyst, due within hours |
+| **Vs yesterday** | Dec-14 composite **+3 (bullish confluence) → today -2 (stand aside)**: the Dec-11 sweep-and-reclaim thesis was invalidated when price broke back below the 3716-3719 reclaim zone on Dec-14 and closed at a fresh multi-day low of 3665.58; DXY's apparent Dec-11 rollover gave way to renewed dollar strength; GDX/GDXJ broke to a fresh multi-week low — three of four votes flipped from supportive to unconfirmed/bearish |
 
 ## DAILY 4-VOTE LEDGER
-- 🟢 XAUUSD: confirmed DCL — structural sweep then reclaim | Price swept every intervening swing low down to a fresh $3,641.48 (Dec-11 04:00 UTC H4 low), undercutting the prior breakdown structure, then staged a violent reversal bar (08:00 UTC: low $3,647.37 → close $3,729.95) that reclaimed the entire $3,719-$3,733 zone broken on Dec-10, and held that reclaim into the close at $3,731.15 — a confirmed sweep-and-reclaim daily-cycle low, not mere compression | vote: **+1**
-- 🟢 DXY: failure/rejection at the breakout high, rolling over | After Dec-10's impulsive expansion to a D1 high of 105.748 (close 105.672, strongest close since March 2025), Dec-11 tried to extend to 105.683 (08:00 UTC H4 high) and failed outright, collapsing to a 105.227 low before settling near 105.465 — a lower D1 close (105.465 vs 105.672) and a clean rejection of the prior cycle high, a structural rollover that is bullish for gold | vote: **+1**
-- ⚪ USOIL: MT5 feed still returns `symbol not found or no tick`; web commentary describes WTI range-bound roughly $80-88 on a Q4/2027 oversupply narrative with no confirmed top or bottom reversal signature this session — genuine structural indecision, not a dated cycle event | vote: **0**
-- 🟢 GDX/GDXJ: miners sweeping a marginal low, reclaiming in tandem with spot | GDX swept a fresh low of $77.68 (Dec-11 16:00 UTC H4, undercutting Dec-10's $78.74 low) then reversed to close $79.74 that bar and $78.93 by day-end; GDXJ's live tick ($95.06, Dec-11 22:54:59 UTC) sits just inside Dec-10's range (94.99-98.86) rather than printing a fresh low, confirming stabilization alongside spot's own DCL reclaim rather than continued distribution | vote: **+1**
+- ⚪ XAUUSD: seeking DCL — unconfirmed H4 sweep-and-bounce inside a still-intact breakdown | Price swept a marginal new low of $3,652.28 (Dec-15 00:00 UTC H4, fractionally below Dec-14's $3,654.35 low) then staged a clean two-bar higher-low reclaim to $3,708.38 and back to $3,695.15, but remains well below the $3,716.04-3,719 zone broken on Dec-14 and below Dec-11's $3,731.15 close — a real but shallow bounce, not a confirmed cycle low, with PPI due in hours | vote: **0**
+- 🔴 DXY: structural expansion resumed, fresh multi-week highs | MT5 feed is frozen at Friday's $105.465 close (Dec-11 D1), which yesterday's report read as a rollover from the $105.748 cycle high; independent web reporting since then describes the dollar index printing fresh highs into this week (cited as its strongest levels since April 2025 / near 21-month highs) on the back of the hawkish Dec-9 FOMC hike and a firmer 2027 rate-hike dot plot — the Dec-11 pullback was the false signal, not a durable rollover | vote: **-1**
+- ⚪ USOIL: sustained oversupply-driven decline, no basing signature | MT5 symbol still errors (`symbol not found or no tick`); web reporting describes WTI drifting lower for a fourth straight session into a glut/2027-surplus narrative (OPEC and IEA both flagging oversupply) with no dated top or bottom reversal printed this week — genuine indecision on direction, not a dated cycle event | vote: **0**
+- 🔴 GDX/GDXJ: confirmed distribution, fresh multi-week low, lagging spot's bounce | GDX broke decisively below its entire Dec-7/Dec-11 range ($77.68-84.34) to a new low of $75.86 on Dec-14 (H4 16:00 UTC), closing the session at $76.15; GDXJ did the same, breaking to $91.46 intraday and closing at $91.66, below its own Dec-11 range ($93.53-96.49) — both miners already lagged badly during gold's Dec-11 reclaim and then led the renewed breakdown, with no corresponding bounce available yet (equity markets closed since the Dec-14 NY cash close) while spot attempts to rally | vote: **-1**
 
-**COMPOSITE SCORE: +3 / 4**
-**STANCE: BULLISH CONFLUENCE**
+**COMPOSITE SCORE: -2 / 4**
+**STANCE: STAND ASIDE**
 
 ## RATIONALE
-Gold's Dec-9 FOMC-driven breakdown bottomed on Dec-11 with a textbook liquidity sweep: price undercut every prior swing low to $3,641.48 before a single 08:00 UTC H4 bar reclaimed the entire $3,719-$3,733 zone that had been lost the day before, closing the session at $3,731.15 — a confirmed daily-cycle-low reversal, not compression. That reclaim was mirrored in the dollar, which failed to extend its own Dec-10 breakout beyond 105.683-105.748 and rolled over to a lower close (105.465), and in the miners, where GDX swept a marginal new low ($77.68) before reclaiming in step with spot and GDXJ held inside its prior range rather than breaking down further — three of four votes now confirm the same cycle-low narrative that Friday morning's report (generated before the reclaim bar printed) still read as a confirmed breakdown. USOIL remains unscored on the MT5 side (feed error persists) and the web narrative describes a range-bound, oversupply-driven market with no dated reversal signature, leaving it a genuine 0. The composite clears the +3 bullish threshold on XAUUSD, DXY and GDX/GDXJ alone, but the read rests on a weekend-frozen feed (see Confidence) and November PPI lands the next trading session (Tuesday Dec-15, 13:30 UTC) — this is pre-event positioning, not a green light to hold full size through the print.
+Gold's Dec-9 daily-cycle high ($3,854.34) gave way to a hard Dec-10 breakdown and an apparent Dec-11 sweep-and-reclaim back to $3,731.15, but that reclaim failed outright on Dec-14 when price broke back below the $3,716-3,719 zone and closed at $3,665.58 — a fresh multi-day low — before today's Asian session swept a marginal new low at $3,652.28 and bounced sharply to $3,695.15, a shallow, as-yet-unconfirmed H4 reversal (Vote 1: 0). That bounce is fighting a dollar that, per web corroboration, has continued making fresh multi-week highs since the hawkish Dec-9 FOMC hike despite the MT5 feed itself being frozen at Friday's close (Vote 2: -1), and gold miners that broke decisively to new multi-week lows on Dec-14 and remain unable to confirm a low alongside spot (Vote 4: -1). USOIL offers no counterweight, still grinding lower on an oversupply narrative with no reversal signature and an errored MT5 feed (Vote 3: 0). The composite of -2 sits squarely in the -2/+2 stand-aside band — two votes lean bearish, two are genuinely unresolved — and November PPI lands at 13:30 UTC today, a hot print would hand the dollar and DXY-vote further ammunition while a soft print could validate today's gold bounce, so any read taken now is pre-event positioning that the data does not yet support trading through.
 
 ## VISUAL TRADE PLAN - PRICE LADDER (XAUUSD)
 ```
-3842.89   ---  Dec 10 00:00 UTC H4 high; extended target toward the pre-breakdown range
-3740.13   ---  Dec 11 12:00 UTC H4 high; immediate retest / judas-swing resistance
-3731.15  >>>  CURRENT SPOT — live MT5 bid (Fri Dec-11 cash close; weekend-stale, see Confidence)
-3716.04   ---  Dec 11 20:00 UTC H4 low; immediate support / first retest zone
-3641.48   ---  Dec 11 04:00 UTC H4 low; swept daily-cycle low, hard invalidation on reclaim failure
-3630.58   ---  Dec 4 D1 low; prior daily-cycle low, deeper structural invalidation
+3747.74   ---  Dec 14 00:00 UTC H4/D1 high; deeper overhead supply, bull invalidation-of-bearish-thesis level
+3716.04   ---  Dec 11 20:00 UTC H4 low; broken structure now resistance, must reclaim to re-open bull case
+3695.15  >>>  CURRENT SPOT — live MT5 bid
+3652.28   ---  Dec 15 00:00 UTC H4 low; today's Asian-session sweep low, immediate support/retest
+3641.48   ---  Dec 11 04:00 UTC H4 low; key structural support, daily-cycle low candidate
+3630.58   ---  Dec 4 D1 low; multi-week structural low, deeper invalidation on a breakdown
 ```
 
 ## QUARTERLY THEORY SESSION CADENCE
-- Q1 (06:00-07:30 UTC): asian range capture, baseline liquidity formation — feed is weekend-stale into this window; expect the Asian range to establish around the unconfirmed ~$3,705-$3,731 zone, with the first task being to confirm live spot against the ladder above.
-- Q2 (07:30-09:00 UTC): judas swing / liquidity run against composite bias — with the ledger bullish (+3), a probe down toward 3716.04-3707 to run sell-stops is the expected judas leg; a failure to close back below 3707 confirms it as a false move.
-- Q3 (09:00-10:30 UTC): true trend distribution in direction of composite bias — bias favors a push back toward 3740.13 and then the 3794-3842 zone if the judas sweep rejects as expected; no scheduled event risk this window, though tomorrow's PPI is close enough to keep size measured.
-- Q4 (10:30-12:00 UTC): terminal distribution, reversal or rebalance — watch for exhaustion near 3740-3754 as desks square up into the London close; a clean break and hold above 3754 would be the first sign of a true trend extension rather than a retest.
+- Q1 (06:00-07:30 UTC): asian range capture, baseline liquidity formation — today's Asian range is already defined by the $3,652.28-3,708.38 sweep-and-bounce; expect consolidation near $3,690-3,700 into London as the range matures.
+- Q2 (07:30-09:00 UTC): judas swing / liquidity run against composite bias — with the ledger unresolved (-2, no confluence), a probe toward $3,716.04 to run buy-stops or back toward $3,652-3,665 to run sell-stops is equally plausible; neither resolves the stand-aside call without a closed confirmation beyond today's range.
+- Q3 (09:00-10:30 UTC): true trend distribution in direction of composite bias — no execution is authorised regardless of which way this window leans; treat any directional push here as pre-PPI positioning, not a trend to join.
+- Q4 (10:30-12:00 UTC): terminal distribution, reversal or rebalance — desks should be flattening/squaring into the 13:30 UTC PPI print, not building fresh risk; watch for a pre-event drift toward $3,716 (if dollar softens into the number) or $3,652-3,641 (if it firms further).
 
 ## EXECUTION PARAMETERS
-- Directional bias: long
-- Entry trigger: rejection/long entry on a retest of the 3716.04-3707.34 support zone that holds (no close below 3707), or a confirmed sweep-and-reclaim of 3716.04 during the Q2 judas window
-- Take profit 1: 3740.13
-- Take profit 2: 3842.89
-- Hard invalidation: 3641.48 (a close back below negates the Dec-11 reclaim and flips Vote 1 toward 0/-1)
-- Re-arm conditions: a close back below 3641.48, or DXY reclaiming back above 105.683-105.748, would flip votes toward 0 and pull composite into the -2..+2 stand-aside band — reassess the full ledger before adding risk. Regardless of the ledger, reduce size or flatten ahead of November PPI (Tue Dec-15, 13:30 UTC) — this read is pre-event positioning, not a basis for holding full size through the print. Confirm live spot against the ladder above before any execution given the weekend-stale feed.
+- Directional bias: cash
+- Entry trigger: NONE authorised — composite is in the -2/+2 stand-aside band
+- Take profit 1: n/a
+- Take profit 2: n/a
+- Hard invalidation: n/a
+- Re-arm conditions: Bullish re-arm needs XAUUSD to close back above $3,716.04 (flips Vote 1 to +1) alongside fresh evidence DXY is actually rolling over and GDX/GDXJ stabilizing/reclaiming their broken range (Votes 2 and 4 back to 0/+1) — composite would need to reach +3/+4. Bearish re-arm needs a confirmed DXY feed update continuing to fresh highs, USOIL printing a confirmed new daily-cycle low with an impulsive rally (flips Vote 3 to -1), and XAUUSD closing back below $3,641.48/$3,630.58 (flips Vote 1 to -1) to reach -3/-4. Regardless of which way the ledger moves, reduce size or stay flat through the 13:30 UTC November PPI print today — this is event risk, not a basis for a confident directional stance either way.
 
 ## SOURCES
-- `market_levels.json` (repo root) — MetaTrader5 / IC Markets Global, `generated_at_utc` 2026-12-13T12:29:39Z (weekend-stale; last live ticks Fri Dec-11 close)
-- [FX Leaders: Gold Price Forecast — XAU/USD Rebounds to $3,730 Ahead of Central Bank Week (Dec 12, 2026)](https://www.fxleaders.com/news/2026/12/12/gold-price-forecast-xau-usd-rebounds-to-3730-ahead-of-central-bank-week/)
-- [Kitco: Fed Chair Warsh press conference — "Behind the curve? That's not our judgment... we consider the economy strong" (Dec 9, 2026)](https://kitco.com/news/article/2026-12-09/behind-curve-thats-not-our-judgment-we-consider-economy-strong-fed-chair)
-- [FinanceCalendar: US Producer Price Index, December 2026 release date](https://www.financecalendar.com/event/us-producer-price-index-december-2026/)
+- `market_levels.json` (repo root) — MetaTrader5 / IC Markets Global, `generated_at_utc` 2026-12-15T06:55:03Z (XAUUSD/GDX/GDXJ fresh; DXY frozen since Fri Dec-11, USOIL errored)
+- [FX Leaders: Gold Price Forecast — XAU/USD Defends $3,642 Trendline Ahead of US PPI (Dec 15, 2026)](https://www.fxleaders.com/news/2026/12/15/gold-price-forecast-xau-usd-defends-3642-trendline-ahead-of-us-ppi/)
+- [Kitco: Gold prices hit with wave of selling as Fed raises rates, signals two more hikes in 2027 (Dec 9, 2026)](https://kitco.com/news/article/2026-12-09/gold-prices-hit-wave-selling-fed-raises-rates-signals-two-more-hikes-2027)
+- [Morningstar/Dow Jones: The Week in Oil — Crude Between Surplus Prospects, Middle East Attacks (Dec 4, 2026)](https://www.morningstar.com/news/dow-jones/202612045861/the-week-in-oil-crude-between-surplus-prospects-middle-east-attacks)
 
 Price/structure from live MT5 feed (market_levels.json). Not investment advice.
